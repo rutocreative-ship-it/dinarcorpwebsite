@@ -1,0 +1,6 @@
+{
+  "name": "Dinar Studio - Jasa Bangun & Renovasi Rumah",
+  "description": "Website profesional kontraktor bangunan, renovasi, estimasi RAB interaktif, portofolio proyek, dan konsultasi AI konstruksi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
